@@ -113,6 +113,7 @@ Pinned by impact and citations: foundational methods such as GPTQ and AWQ are li
 ## Benchmark evidence packs
 
 - [Bonfyre FPQ Qwen 0.5B benchmark evidence](https://github.com/Nickgonzales76017/bonfyre-fpq-benchmark) - Checksummed historical FPQ receipts for a 994-token Qwen2.5-0.5B slice, plus rerun instructions for FP32 and an open HQQ comparator on the full WikiText-2 test split. The historical FPQ v8 rerunner is currently unavailable; no full-split FPQ result or general advantage over HQQ is established. See the linked methodology and limitations.
+- [llm-vram-benchmarks (NVIDIA GB10 GGUF & KV-cache evidence pack)](https://github.com/xiaobaiworld/llm-vram-benchmarks) - Reproducible llama-bench (llama.cpp b8211, CUDA 13.0) throughput and memory CSV/JSON logs for 7 Q4_K_M/Q8_0 GGUF models on idle NVIDIA GB10 unified memory (3.92% median absolute error vs CUDA VMM peak, 0 underestimates), plus pinned 5-model Hugging Face HTTP 206 GGUF header checks and companion VRAM calculator at [vram.shellnav.com](https://vram.shellnav.com/gguf-estimator-validation). Single-device GB10 measurements only; other GPUs in the repository are strictly separated as theoretical bandwidth specifications.
 
 ## Perplexity Evaluation
 
